@@ -1,0 +1,144 @@
+theme: ''
+controlStyles:
+  - target: Microsoft.UI.Xaml.Controls.PipsPager#QuickActionsPager
+    styles:
+      - Visibility=Collapsed
+  - target: Grid#NotificationCenterGrid
+    styles:
+      - Shadow:=
+      - Background=$BackgroundColor
+      - CornerRadius=$CornerRadius
+      - BorderBrush=Transparent
+  - target: Grid#CalendarCenterGrid
+    styles:
+      - CornerRadius=$CornerRadius
+      - Background=$BackgroundColor
+      - BorderBrush=Transparent
+      - Shadow:=
+  - target: Windows.UI.Xaml.Controls.Border#JumpListRestyledAcrylic
+    styles:
+      - Background=$BackgroundColor
+      - CornerRadius=$CornerRadius
+      - BorderBrush=Transparent
+      - Shadow:=
+  - target: Grid#MediaTransportControlsRegion
+    styles:
+      - Background=$BackgroundColor
+      - CornerRadius=$CornerRadius
+      - BorderBrush=Transparent
+      - Shadow:=
+  - target: Grid#ControlCenterRegion
+    styles:
+      - Background=$BackgroundColor
+      - CornerRadius=$CornerRadius
+      - BorderBrush=Transparent
+      - Shadow:=
+  - target: JumpViewUI.SystemItemListViewItem
+    styles:
+      - CornerRadius=16
+  - target: ControlCenter.PaginatedGridView > Grid > GridView#RootGridView
+    styles:
+      - Height=Auto
+  - target: ContentPresenter#ContentPresenter
+    styles:
+      - BorderBrush=Transparent
+  - target: ControlCenter.PaginatedToggleButton
+    styles:
+      - // Height=40
+      - // Control Center Button outer
+  - target: ControlCenter.PaginatedToggleButton > ContentPresenter#ContentPresenter@CommonStates
+    styles:
+      - Background@Normal:=$ItemBackgroundColor
+      - Background@Checked:=$AccentColor
+      - Background@CheckedPointerOver:=$AccentColorHover
+      - Background@CheckedPressed:=$ItemBackgroundColor
+      - Background@CheckedDisabled:=Red // nah what is this??
+      - // Control Center Button states
+  - target: Grid > Microsoft.UI.Xaml.Controls.AnimatedIcon
+    styles:
+      - Width=20
+      - Height=20
+      - Foreground = $TextColor
+  - target: TextBlock
+    styles:
+      - Foreground=$TextColor
+  - target: Rectangle#HorizontalTrackRect
+    styles:
+      - Fill=$ItemBackgroundColor
+  - target: Rectangle#HorizontalDecreaseRect
+    styles:
+      - Fill=$AccentColor
+  - target: Windows.UI.Xaml.Controls.Primitives.Thumb#HorizontalThumb
+    styles:
+      - Background=$AccentColor
+  - target: Windows.UI.Xaml.Controls.Primitives.Thumb#HorizontalThumb > Border
+    styles:
+      - Background = $DimmedBackgroundColor
+      - BorderBrush=Transparent // Removes the border from the border. (what?)
+  - target: Microsoft.UI.Xaml.Controls.AnimatedIcon#FooterButtonIcon
+    styles:
+      - Width=16
+      - Height=16
+      - Foreground=$TextColor
+  - target: Button#VolumeL2Button > ContentPresenter > StackPanel > FontIcon[1]
+    styles:
+      - FontSize=15
+  - target: StackPanel > ContentPresenter > ContentControl > ContentPresenter > Button > ContentPresenter > StackPanel > TextBlock[2]
+    styles:
+      - FontSize=128
+  - target: Grid#L1Grid > Grid
+    styles:
+      - BorderBrush=Transparent
+  - target: ContentPresenter#PageHeader
+    styles:
+      - Background=Transparent
+  - target: Grid#FullScreenPageRoot > ContentPresenter#PageHeader > Border > Grid > Button#BackButton
+    styles:
+      - CornerRadius=$InnerCornerRadius
+  - target: Border#SwitchKnobOn
+    styles:
+      - Background=$BackgroundColor
+  - target: StackPanel > ContentPresenter > Border
+    styles:
+      - BorderBrush=Transparent
+  - target: Border#WADFeatureFooter
+    styles:
+      - BorderBrush=Transparent
+  - target: Grid#MediaTransportControlsRoot
+    styles:
+      - Background=Transparent
+  - target: Border#ToastBackgroundBorder2
+    styles:
+      - Background=$BackgroundColor
+      - Shadow:=
+      - BorderBrush=Transparent
+      - CornerRadius=$CornerRadius
+  - target: ContentControl > ContentPresenter > Grid > Grid
+    styles:
+      - CornerRadius=8
+      - // Control Center Button
+  - target: ControlCenter.PaginatedToggleButton#ToggleButton[AutomationProperties.Name=Accessibility]
+    styles:
+      - CornerRadius=8
+      - // Control Center Button
+  - target: ControlCenter.PaginatedToggleButton#ToggleButton[AutomationProperties.Name=Cast]
+    styles:
+      - CornerRadius=8
+      - // Control Center Button
+  - target: ControlCenter.PaginatedToggleButton#ToggleButton[AutomationProperties.Name=Project]
+    styles:
+      - CornerRadius=8
+      - // Control Center Button
+styleConstants:
+  - CornerRadius=26
+  - BackgroundColor=#2D4251
+  - TextColor=#E0F2F1
+  - DimmedBackgroundColor=#3D5A6C
+  - AccentColor=#80CBC4
+  - ItemBackgroundColor=#1E2D38
+  - AccentColorHover=#B2DFDB
+  - InnerCornerRadius=20
+  - BackroundColorMinus444=#233642
+  - meta="Licensed under MIT by IcedLuau (@IcedLua)"
+themeResourceVariables:
+  - ''

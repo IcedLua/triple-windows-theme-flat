@@ -1,0 +1,96 @@
+theme: ''
+styleConstants:
+  - ItemRadius=15
+  - BackgroundColor=#1E2D38
+  - TextColor=#B2DFDB
+  - DimmedBackgroundColor=#2D4251
+  - AccentColor=#26A69A
+  - ItemBackgroundColor=#253946
+  - meta="Licensed under MIT by IcedLuau (@IcedLua)"
+controlStyles:
+  - target: Taskbar.TaskbarFrame > Grid#RootGrid > Taskbar.TaskbarBackground > Grid > Rectangle#BackgroundFill
+    styles:
+      - Fill=$BackgroundColor
+  - target: Taskbar.TaskbarBackground#HoverFlyoutBackgroundControl > Grid > Rectangle#BackgroundFill
+    styles:
+      - Fill=$BackgroundColor
+  - target: Rectangle#BackgroundStroke
+    styles:
+      - Visibility=Collapsed
+  - target: Taskbar.ExperienceToggleButton#LaunchListButton[AutomationProperties.AutomationId=StartButton] > Taskbar.TaskListButtonPanel > Border#BackgroundElement
+    styles:
+      - Background=$AccentColor
+      - CornerRadius=200
+  - target: Taskbar.ExperienceToggleButton#LaunchListButton[AutomationProperties.AutomationId=StartButton] > Taskbar.TaskListButtonPanel > Microsoft.UI.Xaml.Controls.AnimatedVisualPlayer#Icon
+    styles:
+      - Visibility=Collapsed
+  - target: Taskbar.ExperienceToggleButton#LaunchListButton[AutomationProperties.AutomationId=StartButton]@PointerOverStates > Taskbar.TaskListButtonPanel > Border#BackgroundElement
+    styles:
+      - Background=$AccentHover
+      - Opacity=1
+  - target: Taskbar.TaskListButton
+    styles:
+      - CornerRadius=$ItemRadius,$ItemRadius,0,0
+      - Height=55
+      - VerticalAlignment=Top
+  - target: Taskbar.TaskListButton > Taskbar.TaskListLabeledButtonPanel > Windows.UI.Xaml.Controls.Border#BackgroundElement
+    styles:
+      - Background=$ItemBackgroundColor
+  - target: Taskbar.TaskListLabeledButtonPanel@RunningIndicatorStates > Rectangle#RunningIndicator
+    styles:
+      - Fill=$DimmedBackgroundColor
+      - Height=4
+      - Width=12
+      - Fill@ActiveRunningIndicator=$AccentColor
+      - Width@ActiveRunningIndicator=35
+      - VerticalAlignment=Bottom
+  - target: Windows.UI.Xaml.Controls.Grid#SystemTrayFrameGrid
+    styles:
+      - Background=$ItemBackgroundColor
+      - Padding=0
+      - MaxHeight=36
+      - Margin=0,0,5,0
+      - CornerRadius=$ItemRadius
+  - target: TextBlock
+    styles:
+      - Foreground=$TextColor
+  - target: SystemTray.ImageIconContent > Grid#ContainerGrid > Image
+    styles:
+      - Width=20
+      - Height=20
+  - target: Windows.UI.Xaml.Controls.Grid#ModalRootGrid > Windows.UI.Xaml.Controls.Border#BackgroundElement
+    styles:
+      - Background=$BackgroundColor
+  - target: Windows.UI.Xaml.Controls.Border#BackgroundDimmingLayer
+    styles:
+      - Background=$DimmedBackgroundColor
+  - target: Windows.UI.Xaml.Controls.Grid#VolumeConfirmator
+    styles:
+      - Background=$BackgroundColor
+      - CornerRadius=32
+      - Height=64
+      - Padding=8
+      - UseLayoutRounding=False
+  - target: Windows.UI.Xaml.Shapes.Rectangle#HorizontalDecreaseRect
+    styles:
+      - Fill=$AccentColor
+  - target: Windows.UI.Xaml.Shapes.Rectangle#HorizontalTrackRect
+    styles:
+      - Fill=$DimmedBackgroundColor
+  - target: Microsoft.UI.Xaml.Controls.AnimatedIcon#VolumeIcon
+    styles:
+      - Foreground=$TextColor
+  - target: Windows.UI.Xaml.Controls.Grid#ConfirmatorMainGrid
+    styles:
+      - Background=Transparent
+      - BorderThickness=0
+      - Shadow:=
+  - target: Border#OverflowFlyoutBackgroundBorder
+    styles:
+      - Background=$BackgroundColor
+      - CornerRadius=$ItemRadius
+      - Shadow:=
+      - BorderBrush:=
+themeResourceVariables:
+  - ''
+xamlDiagnosticsHandling: alert
