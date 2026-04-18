@@ -2,22 +2,23 @@ theme: ''
 disableNewStartMenuLayout: ''
 styleConstants:
   - ItemRadius=15
-  - BackgroundColor=#2D4251
-  - TextColor=#E0F2F1
-  - DimmedBackgroundColor=#374C5C
-  - AccentColor=#4DB6AC
-  - ItemBackgroundColor=#3D5A6C
   - ItemRadiusCSS=15px
-  - meta="Licensed under MIT by IcedLuau (@IcedLua)"
+  - BackgroundColor=#1A1F26
+  - PrimaryElevated=#252D37
+  - TextColor=#F0F4F6
+  - TextSecondary=#B8C5D1
+  - DimmedBackgroundColor=#2F3A47
+  - AccentColor=#2D9D8E
+  - AccentColorHover=#39B5A3
+  - ItemBackgroundColor=#252D37
+  - meta="Licensed under MIT by IcedLua (@IcedLua)"
 controlStyles:
   - target: Border#AcrylicBorder
     styles:
       - Background=$BackgroundColor
-      - // Start Menu Background
   - target: Border#AppBorder
     styles:
       - Background=$BackgroundColor
-      - // Search Menu Background
   - target: Windows.UI.Xaml.Controls.TextBlock
     styles:
       - Foreground=$TextColor
