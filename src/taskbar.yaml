@@ -1,12 +1,16 @@
 theme: ''
 styleConstants:
   - ItemRadius=15
-  - BackgroundColor=#1E2D38
-  - TextColor=#B2DFDB
-  - DimmedBackgroundColor=#2D4251
-  - AccentColor=#26A69A
-  - ItemBackgroundColor=#253946
-  - meta="Licensed under MIT by IcedLuau (@IcedLua)"
+  - BackgroundColor=#1A1F26
+  - PrimaryElevated=#252D37
+  - TextColor=#F0F4F6
+  - DimmedBackgroundColor=#2F3A47
+  - AccentColor=#2D9D8E
+  - AccentColorHover=#39B5A3
+  - AccentActive=#4FCCD9
+  - ItemBackgroundColor=#252D37
+  - SuccessColor=#66BB6A
+  - meta="Licensed under MIT by IcedLua (@IcedLua)"
 controlStyles:
   - target: Taskbar.TaskbarFrame > Grid#RootGrid > Taskbar.TaskbarBackground > Grid > Rectangle#BackgroundFill
     styles:
@@ -26,7 +30,7 @@ controlStyles:
       - Visibility=Collapsed
   - target: Taskbar.ExperienceToggleButton#LaunchListButton[AutomationProperties.AutomationId=StartButton]@PointerOverStates > Taskbar.TaskListButtonPanel > Border#BackgroundElement
     styles:
-      - Background=$AccentHover
+      - Background=$AccentColorHover
       - Opacity=1
   - target: Taskbar.TaskListButton
     styles:
